@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.firesweep.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "SweepAttackParticleMixin",
+    "ParticleColorAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
